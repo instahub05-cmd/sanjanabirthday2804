@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sanjana ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+}
+
+.container {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+.main-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+}
+
+.message {
+    display: none;
+    font-size: 20px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    animation: fadeIn 2s;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.yes {
+    background: white;
+    color: #ff4b7d;
+}
+
+.no {
+    background: black;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#extra {
+    display: none;
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.heart {
+    font-size: 35px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(20px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Do You Love Me? ❤️</h1>
+
+    <!-- Image -->
+    <img src="sanjana.jpeg" class="main-img" alt="Sanjana">
+
+    <!-- Buttons -->
+    <div>
+        <button class="yes" onclick="yesClick()">Yes 💖</button>
+        <button class="no" onclick="noClick()">No 😢</button>
+    </div>
+
+    <!-- Hidden Birthday Message -->
+    <div id="message" class="message">
+        <h1>🎂 Happy Birthday 🎂</h1>
+        <h2>Sanjana Singh ❤️</h2>
+
+        <p>
+            You are incredible, truly amazing, and just like an angel. ✨  
+            You are the best part of my life, and I’m really grateful to have you. ❤️  
+            <br><br>
+            Wish you a very Happy Birthday! 🎉  
+            Everything will be okay… sab kuch theek ho jayega, don’t worry. 💫  
+            <br><br>
+            And always remember —  
+            You are awesome, and the most beautiful person I have ever met. 💖
+        </p>
+
+        <div class="heart">💋💖💋</div>
+
+        <button onclick="showExtra()">Click for Surprise 🎁</button>
+        <button onclick="playSong()">Play Your Song 🎵</button>
+
+        <div id="extra">
+            You mean everything to me, Sanjana ❤️😊
+        </div>
+    </div>
+
+</div>
+
+<script>
+function noClick() {
+    alert("Wrong option 😜 Please choose YES ❤️");
+}
+
+function yesClick() {
+    document.getElementById("message").style.display = "block";
+}
+
+function showExtra() {
+    document.getElementById("extra").style.display = "block";
+}
+
+function playSong() {
+    window.open("https://www.youtube.com/watch?v=Umqb9KENgmk", "_blank");
+}
+</script>
+
+</body>
+</html>
